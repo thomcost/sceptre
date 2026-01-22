@@ -13,8 +13,8 @@ with open("CHANGELOG.md") as history_file:
 install_requirements = [
     "boto3>=1.3,<2.0",
     "click==6.7",
-    "PyYaml==3.13",
-    "Jinja2>=2.8,<3",
+    "PyYaml==5.4",
+    "Jinja2>=2.8,<4",
     "packaging==16.8",
     "colorama==0.3.7",
     "six==1.11.0",
